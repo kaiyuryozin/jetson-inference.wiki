@@ -12,3 +12,17 @@ NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http
 共用 [tensorNet](https://github.com/dusty-nv/jetson-inference/blob/master/tensorNet.h) objectから継承します。 ライブカメラからのストリーミングやディスクからの画像処理の例が提供されています。 付属のドキュメントについては、[Deep Vision API Reference Specification](https://rawgit.com/dusty-nv/jetson-inference/master/docs/html/index.html) を参照してください。
 
 ![](https://raw.githubusercontent.com/dusty-nv/jetson-inference/master/docs/images/deep-vision-primitives.png)
+
+**共用tensorNetオブジェクト**
+
+>   See Image Segmentation models and training guide with aerial drone dataset.   
+>   Try Object Detection training guide using DIGITS & MS-COCO training dataset.   
+>   Use Image Recognition training guide with DIGITS & ImageNet ILSVRC12 dataset.  
+>   Check out our next GitHub tutorial, Deep Reinforcement Learning in Robotics.   
+>   Jetson AGX Xavier Developer Kit and JetPack 4.1 EA is now available and supported in the repo.  
+
+>空中無人機データセットを使用した画像セグメンテーションモデルとトレーニングガイドを参照してください。
+> DIGITS＆MS-COCOトレーニングデータセットを使用して、Object Detectionトレーニングガイドを試してください。
+> DIGITSおよびImageNet ILSVRC12データセットを使用した画像認識トレーニングガイドを使用してください。
+>次のGitHubチュートリアル「ロボットの深い強化学習」をチェックしてください。
+> Jetson AGX Xavier Developer KitとJetPack 4.1 EAが利用可能になり、レポでサポートされます。
