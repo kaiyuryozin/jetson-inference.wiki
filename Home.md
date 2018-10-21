@@ -13,8 +13,6 @@ NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http
 
 ![](https://raw.githubusercontent.com/dusty-nv/jetson-inference/master/docs/images/deep-vision-primitives.png)
 
-**共用tensorNetオブジェクト**
-
 >   See [Image Segmentation](https://github.com/dusty-nv/jetson-inference?fbclid=IwAR3s-NcAAUAUpIkmWGCYJmEu7HK6yWvZBE_WgxXKbTjNeZl9MBnccs8cOD0#image-segmentation-with-segnet) models and training guide with aerial drone dataset.   
 >   Try [Object Detection](https://github.com/dusty-nv/jetson-inference?fbclid=IwAR3s-NcAAUAUpIkmWGCYJmEu7HK6yWvZBE_WgxXKbTjNeZl9MBnccs8cOD0#locating-object-coordinates-using-detectnet) training guide using DIGITS & MS-COCO training dataset.   
 >   Use [Image Recognition](https://github.com/dusty-nv/jetson-inference?fbclid=IwAR3s-NcAAUAUpIkmWGCYJmEu7HK6yWvZBE_WgxXKbTjNeZl9MBnccs8cOD0#re-training-the-network-with-digits) training guide with DIGITS & ImageNet ILSVRC12 dataset.  
