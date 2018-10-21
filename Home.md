@@ -29,10 +29,10 @@ NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http
 
 ## Table of Contents
 
-- [DIGITS Workflow]()  
-- [System Setup]()  
-- [Building from Source on Jetson]()  
-- [Classifying Images with ImageNet]()  
+- [DIGITS Workflow](https://github.com/kaiyuryozin/jetson-inference/wiki/1.-DIGITS-Workflow)  
+- [System Setup](https://github.com/kaiyuryozin/jetson-inference/wiki/2.System-Setup)  
+- [Building from Source on Jetson](https://github.com/kaiyuryozin/jetson-inference/wiki/3.Building-from-Source-on-Jetson)  
+- [Classifying Images with ImageNet](https://github.com/kaiyuryozin/jetson-inference/wiki/4.Classifying-Images-with-ImageNet)  
   + [Using the Console Program on Jetson]()  
   + [Running the Live Camera Recognition Demo]()  
   + [Re-training the Network with DIGITS]()  
@@ -43,7 +43,7 @@ NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http
   + [Testing Classification Model in DIGITS]()  
   + [Downloading Model Snapshot to Jetson]()  
   + [Loading Custom Models on Jetson]()  
-- [Locating Object Coordinates using DetectNet]()  
+- [Locating Object Coordinates using DetectNet](https://github.com/kaiyuryozin/jetson-inference/wiki/5.Locating-Object-Coordinates-using-DetectNet)  
   + [Detection Data Formatting in DIGITS]()  
   + [Downloading the Detection Dataset]()  
   + [Importing the Detection Dataset into DIGITS]()  
@@ -54,7 +54,7 @@ NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http
   + [Processing Images from the Command Line on Jetson]()  
   + [Multi-class Object Detection Models]()  
   + [Running the Live Camera Detection Demo on Jetson]()  
-- [Image Segmentation with SegNet]()  
+- [Image Segmentation with SegNet](https://github.com/kaiyuryozin/jetson-inference/wiki/6.Image-Segmentation-with-SegNet)  
   + [Downloading Aerial Drone Dataset]()  
   + [Importing the Aerial Dataset into DIGITS]()  
   + [Generating Pretrained FCN-Alexnet]()  
