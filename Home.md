@@ -62,3 +62,13 @@ NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http
   + Testing Inference Model in DIGITS  
   + FCN-Alexnet Patches for TensorRT  
   + Running Segmentation Models on Jetson  
+
+## 推奨システム要件
+
+トレーニングGPU：Maxwell、Pascal、またはVoltaベースのGPU（理想的には少なくとも6GBのビデオメモリを搭載）
+                         オプションでAWS P2/P3インスタンスまたはMicrosoft Azure Nシリーズ
+                         Ubuntu 14.04 x86_64またはUbuntu 16.04 x86_64。
+
+展開：JetPack 4.0 DP EAを搭載したJetson Xavier開発キット（Ubuntu 18.04 aarch64）。
+                         Jetson TX2 Developer Kit（Jet Pack 3.0以降）（Ubuntu 16.04 aarch64）。
+                         Jetson TX1 Developer Kit（Jet Pack 2.3以降）（Ubuntu 16.04 aarch64）
