@@ -54,7 +54,7 @@ NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http
   + [Processing Images from the Command Line on Jetson]()  
   + [Multi-class Object Detection Models]()  
   + [Running the Live Camera Detection Demo on Jetson]()  
-- Image Segmentation with SegNet]()  
+- [Image Segmentation with SegNet]()  
   + [Downloading Aerial Drone Dataset]()  
   + [Importing the Aerial Dataset into DIGITS]()  
   + [Generating Pretrained FCN-Alexnet]()  
