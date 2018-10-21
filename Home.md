@@ -21,8 +21,8 @@ NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http
 >   Check out our next GitHub tutorial, Deep Reinforcement Learning in Robotics.   
 >   Jetson AGX Xavier Developer Kit and JetPack 4.1 EA is now available and supported in the repo.  
 
->空中無人機データセットを使用した画像セグメンテーションモデルとトレーニングガイドを参照してください。
-> DIGITS＆MS-COCOトレーニングデータセットを使用して、Object Detectionトレーニングガイドを試してください。
-> DIGITSおよびImageNet ILSVRC12データセットを使用した画像認識トレーニングガイドを使用してください。
->次のGitHubチュートリアル「ロボットの深い強化学習」をチェックしてください。
-> Jetson AGX Xavier Developer KitとJetPack 4.1 EAが利用可能になり、レポでサポートされます。
+>空中無人機データセットを使用した画像セグメンテーションモデルとトレーニングガイドを参照してください。  
+> DIGITS＆MS-COCOトレーニングデータセットを使用して、Object Detectionトレーニングガイドを試してください。  
+> DIGITSおよびImageNet ILSVRC12データセットを使用した画像認識トレーニングガイドを使用してください。  
+>次のGitHubチュートリアル「ロボットの深い強化学習」をチェックしてください。  
+> Jetson AGX Xavier Developer KitとJetPack 4.1 EAが利用可能になり、レポでサポートされます。  
