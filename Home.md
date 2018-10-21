@@ -1,7 +1,7 @@
 Welcome to the jetson-inference wiki!
 
 
-# ディープラーニングの導入
+# [ディープラーニングの導入]()
 
 NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http://www.nvidia.com/object/embedded-systems.html)のための推論と [deep vision runtime library](https://rawgit.com/dusty-nv/jetson-inference/master/docs/html/index.html)のトレーニングガイドへようこそ。
 
