@@ -26,3 +26,39 @@ NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http
 > DIGITSおよびImageNet ILSVRC12データセットを使用した画像認識トレーニングガイドを使用してください。  
 >次のGitHubチュートリアル「ロボットの深い強化学習」をチェックしてください。  
 > Jetson AGX Xavier Developer KitとJetPack 4.1 EAが利用可能になり、レポでサポートされます。  
+
+## Table of Contents
+
+-DIGITS Workflow
+-System Setup
+-Building from Source on Jetson
+-Classifying Images with ImageNet
++Using the Console Program on Jetson
++Running the Live Camera Recognition Demo
++Re-training the Network with DIGITS
++Downloading Image Recognition Dataset
++Customizing the Object Classes
++Importing Classification Dataset into DIGITS
++Creating Image Classification Model with DIGITS
++Testing Classification Model in DIGITS
++Downloading Model Snapshot to Jetson
++Loading Custom Models on Jetson
+-Locating Object Coordinates using DetectNet
+Detection Data Formatting in DIGITS
+Downloading the Detection Dataset
+Importing the Detection Dataset into DIGITS
+Creating DetectNet Model with DIGITS
+Testing DetectNet Model Inference in DIGITS
+Downloading the Model Snapshot to Jetson
+DetectNet Patches for TensorRT
+Processing Images from the Command Line on Jetson
+Multi-class Object Detection Models
+Running the Live Camera Detection Demo on Jetson
+Image Segmentation with SegNet
+Downloading Aerial Drone Dataset
+Importing the Aerial Dataset into DIGITS
+Generating Pretrained FCN-Alexnet
+Training FCN-Alexnet with DIGITS
+Testing Inference Model in DIGITS
+FCN-Alexnet Patches for TensorRT
+Running Segmentation Models on Jetson
