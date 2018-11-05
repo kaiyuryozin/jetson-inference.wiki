@@ -3,7 +3,7 @@ Welcome to the jetson-inference wiki!
 
 # [Deploying Deep Learning](https://github.com/dusty-nv/jetson-inference#deploying-deep-learning)
 
-NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http://www.nvidia.com/object/embedded-systems.html)のための推論と [deep vision runtime library](https://rawgit.com/dusty-nv/jetson-inference/master/docs/html/index.html)のトレーニングガイドへようこそ。
+　NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http://www.nvidia.com/object/embedded-systems.html)のための推論と [deep vision runtime library](https://rawgit.com/dusty-nv/jetson-inference/master/docs/html/index.html)のトレーニングガイドへようこそ。
 
 このレポは、NVIDIA [TensorRT](https://developer.nvidia.com/tensorrt)を使用して、組み込みプラットフォームにニューラルネットワークを効率的に導入し、グラフ最適化、カーネル融合、Jetsonの半精度FP16を使用してパフォーマンスと電力効率を改善します。
 
