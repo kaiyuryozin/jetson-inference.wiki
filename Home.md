@@ -12,11 +12,11 @@ NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http
 
 ![](https://raw.githubusercontent.com/dusty-nv/jetson-inference/master/docs/images/deep-vision-primitives.png)
 
->   See [Image Segmentation](https://github.com/dusty-nv/jetson-inference?fbclid=IwAR3s-NcAAUAUpIkmWGCYJmEu7HK6yWvZBE_WgxXKbTjNeZl9MBnccs8cOD0#image-segmentation-with-segnet) models and training guide with aerial drone dataset.   
->   Try [Object Detection](https://github.com/dusty-nv/jetson-inference?fbclid=IwAR3s-NcAAUAUpIkmWGCYJmEu7HK6yWvZBE_WgxXKbTjNeZl9MBnccs8cOD0#locating-object-coordinates-using-detectnet) training guide using DIGITS & MS-COCO training dataset.   
->   Use [Image Recognition](https://github.com/dusty-nv/jetson-inference?fbclid=IwAR3s-NcAAUAUpIkmWGCYJmEu7HK6yWvZBE_WgxXKbTjNeZl9MBnccs8cOD0#re-training-the-network-with-digits) training guide with DIGITS & ImageNet ILSVRC12 dataset.  
->   Check out our next GitHub tutorial, [Deep Reinforcement Learning in Robotics](http://github.com/dusty-nv/jetson-reinforcement).   
->   Jetson AGX Xavier Developer Kit and JetPack 4.1 EA is [now available](https://news.developer.nvidia.com/nvidia-jetson-agx_xavier-developer-kit-now-available/) and supported in the repo.  
+   See [Image Segmentation](https://github.com/dusty-nv/jetson-inference?fbclid=IwAR3s-NcAAUAUpIkmWGCYJmEu7HK6yWvZBE_WgxXKbTjNeZl9MBnccs8cOD0#image-segmentation-with-segnet) models and training guide with aerial drone dataset.   
+   Try [Object Detection](https://github.com/dusty-nv/jetson-inference?fbclid=IwAR3s-NcAAUAUpIkmWGCYJmEu7HK6yWvZBE_WgxXKbTjNeZl9MBnccs8cOD0#locating-object-coordinates-using-detectnet) training guide using DIGITS & MS-COCO training dataset.   
+   Use [Image Recognition](https://github.com/dusty-nv/jetson-inference?fbclid=IwAR3s-NcAAUAUpIkmWGCYJmEu7HK6yWvZBE_WgxXKbTjNeZl9MBnccs8cOD0#re-training-the-network-with-digits) training guide with DIGITS & ImageNet ILSVRC12 dataset.  
+   Check out our next GitHub tutorial, [Deep Reinforcement Learning in Robotics](http://github.com/dusty-nv/jetson-reinforcement).   
+   Jetson AGX Xavier Developer Kit and JetPack 4.1 EA is [now available](https://news.developer.nvidia.com/nvidia-jetson-agx_xavier-developer-kit-now-available/) and supported in the repo.  
 
 >空中無人機データセットを使用した画像セグメンテーションモデルとトレーニングガイドを参照してください。  
 > DIGITS＆MS-COCOトレーニングデータセットを使用して、Object Detectionトレーニングガイドを試してください。  
