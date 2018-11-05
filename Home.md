@@ -1,7 +1,7 @@
 Welcome to the jetson-inference wiki!
 
 
-# [Deploying Deep Learning　ディープラーニングの導入](https://github.com/dusty-nv/jetson-inference#deploying-deep-learning)
+# [Deploying Deep Learning](https://github.com/dusty-nv/jetson-inference#deploying-deep-learning)
 
 NVIDIA [DIGITS](https://github.com/NVIDIA/DIGITS)と[Jetson Xavier/TX1/TX2](http://www.nvidia.com/object/embedded-systems.html)のための推論と [deep vision runtime library](https://rawgit.com/dusty-nv/jetson-inference/master/docs/html/index.html)のトレーニングガイドへようこそ。
 
