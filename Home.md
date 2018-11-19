@@ -43,7 +43,7 @@ Jetson TX1 - JetPack 2.3.1 / L4T R24.2.1 aarch64 (Ubuntu 16.04 LTS)
 
 ## Table of Contents
 
-- [DIGITS Workflow](https://github.com/kaiyuryozin/jetson-inference/wiki/1.-DIGITS-Workflow)  
+- [DIGITS Workflow](https://github.com/kaiyuryozin/jetson-inference/wiki/1.DIGITS-Workflow)  
 - [System Setup](https://github.com/kaiyuryozin/jetson-inference/wiki/2.System-Setup)  
 - [Building from Source on Jetson](https://github.com/kaiyuryozin/jetson-inference/wiki/3.Building-from-Source-on-Jetson)  
 - [Classifying Images with ImageNet](https://github.com/kaiyuryozin/jetson-inference/wiki/4.Classifying-Images-with-ImageNet)  
